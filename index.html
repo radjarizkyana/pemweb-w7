@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Absensi Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Sistem Absensi Sederhana</h1>
+            <button id="logoutBtn" class="btn-logout hidden">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="login-section">
+            <article class="login-card">
+                <h2>Login Pengguna</h2>
+                <form id="loginForm">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Masukkan username">
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Masukkan password">
+
+                    <button type="submit" class="btn-login">Login</button>
+                </form>
+            </article>
+
+            <article id="absensiSection" class="absensi hidden">
+                <h2>Form Absensi</h2>
+                <form id="absensiForm">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+                    <label for="status">Status Kehadiran</label>
+                    <select id="status">
+                        <option value="">-- Pilih Status --</option>
+                        <option value="Hadir">Hadir</option>
+                        <option value="Izin">Izin</option>
+                        <option value="Sakit">Sakit</option>
+                        <option value="Alpha">Alpha</option>
+                    </select>
+
+                    <button type="submit" class="btn-absen">Kirim Absensi</button>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>Muhammad Radja Rizkyana</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
